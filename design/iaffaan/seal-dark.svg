@@ -1,0 +1,5 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1024" height="1024" viewBox="0 0 100 100">
+<title>BloomPath seal</title>
+<g id="medal"><circle cx="50" cy="50" r="48" fill="#0F172A" stroke="#F8FAF9" stroke-width="3"/><circle cx="50" cy="50" r="41" stroke="#14B8A6" fill="none" stroke-dasharray="2 4" stroke-width="4"/></g>
+<g transform="translate(22 22) scale(0.56)"><g id="sprout"><path fill="#F8FAF9" d="M49 47Q17 49 14 16Q46 15 49 47M53 38Q52 9 84 8Q84 36 53 38"/></g><g id="trail" fill="none" stroke="#14B8A6" stroke-width="9" stroke-linecap="round"><path d="M78 46C65 57 24 47 23 63S76 65 72 78Q70 88 43 90"/></g></g>
+</svg>

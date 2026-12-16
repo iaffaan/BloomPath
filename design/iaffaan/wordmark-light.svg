@@ -1,0 +1,5 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1024" height="256" viewBox="0 0 400 100">
+<title>BloomPath wordmark</title>
+<rect id="paper" width="400" height="100" fill="#F8FAF9"/>
+<g transform="translate(18 18) scale(0.64)"><g id="sprout"><path fill="#0F4C3A" d="M49 47Q17 49 14 16Q46 15 49 47M53 38Q52 9 84 8Q84 36 53 38"/></g><g id="trail" fill="none" stroke="#08776C" stroke-width="9" stroke-linecap="round"><path d="M78 46C65 57 24 47 23 63S76 65 72 78Q70 88 43 90"/></g></g>
+<g id="lettering" fill="#0F4C3A"><text x="99" y="55" font-family="Georgia" font-size="51" font-weight="bold">BloomPath</text><text x="102" y="80" font-family="Arial" font-size="17" letter-spacing="1">Grow at your own pace</text></g></svg>
