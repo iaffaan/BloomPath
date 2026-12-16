@@ -1,0 +1,143 @@
+{
+  "id": "wellness-screen-breaks-v1",
+  "title": "A pocket of time away from screens",
+  "category": "wellness",
+  "description": "Use a gap between classes to explore a short offline activity.",
+  "targetAudience": "Students who want a flexible screen break",
+  "estimatedDurationWeeks": 2,
+  "safetyDisclaimer": "This is a general habit exercise, not medical advice. Keep essential alerts and assistive devices available. Skip breaks whenever safety or responsibilities require your attention.",
+  "milestones": [
+    {
+      "weekNumber": 1,
+      "title": "Notice your surroundings",
+      "rewardBadge": "Quiet Observer"
+    },
+    {
+      "weekNumber": 2,
+      "title": "Find a favourite activity",
+      "rewardBadge": "Hobby Explorer"
+    }
+  ],
+  "phases": [
+    {
+      "phaseNumber": 1,
+      "title": "Week 1: Find a quiet window",
+      "tasks": [
+        {
+          "taskId": "break-p1-t1",
+          "title": "Pick a break",
+          "description": "Choose a five-minute gap after class. Keep your phone available for urgent calls.",
+          "durationMinutes": 2,
+          "frequency": "daily",
+          "dayOfWeek": [
+            "Mon",
+            "Tue",
+            "Wed",
+            "Thu",
+            "Fri",
+            "Sat",
+            "Sun"
+          ],
+          "recommendedTime": "12:25",
+          "equipmentNeeded": []
+        },
+        {
+          "taskId": "break-p1-t2",
+          "title": "Look for a pattern",
+          "description": "During your break, notice one detail in your surroundings. Stay somewhere safe, away from traffic.",
+          "durationMinutes": 5,
+          "frequency": "daily",
+          "dayOfWeek": [
+            "Mon",
+            "Tue",
+            "Wed",
+            "Thu",
+            "Fri",
+            "Sat",
+            "Sun"
+          ],
+          "recommendedTime": "12:30",
+          "equipmentNeeded": []
+        },
+        {
+          "taskId": "break-p1-t3",
+          "title": "Make a note",
+          "description": "Write one word about the break. Skip the note if you lack privacy.",
+          "durationMinutes": 1,
+          "frequency": "daily",
+          "dayOfWeek": [
+            "Mon",
+            "Tue",
+            "Wed",
+            "Thu",
+            "Fri",
+            "Sat",
+            "Sun"
+          ],
+          "recommendedTime": "12:35",
+          "equipmentNeeded": []
+        }
+      ]
+    },
+    {
+      "phaseNumber": 2,
+      "title": "Week 2: Make room for a hobby",
+      "tasks": [
+        {
+          "taskId": "break-p2-t1",
+          "title": "Choose an activity",
+          "description": "Pick a small offline activity, like doodling or folding paper. Use materials already at hand.",
+          "durationMinutes": 2,
+          "frequency": "daily",
+          "dayOfWeek": [
+            "Mon",
+            "Tue",
+            "Wed",
+            "Thu",
+            "Fri",
+            "Sat",
+            "Sun"
+          ],
+          "recommendedTime": "12:25",
+          "equipmentNeeded": []
+        },
+        {
+          "taskId": "break-p2-t2",
+          "title": "Take a hobby break",
+          "description": "Try your activity for five minutes. Stop sooner if you feel uncomfortable or need to respond to someone.",
+          "durationMinutes": 5,
+          "frequency": "daily",
+          "dayOfWeek": [
+            "Mon",
+            "Tue",
+            "Wed",
+            "Thu",
+            "Fri",
+            "Sat",
+            "Sun"
+          ],
+          "recommendedTime": "12:30",
+          "equipmentNeeded": []
+        },
+        {
+          "taskId": "break-p2-t3",
+          "title": "Keep what worked",
+          "description": "Decide whether to repeat, shorten or move the break tomorrow. Leave missed days behind.",
+          "durationMinutes": 1,
+          "frequency": "daily",
+          "dayOfWeek": [
+            "Mon",
+            "Tue",
+            "Wed",
+            "Thu",
+            "Fri",
+            "Sat",
+            "Sun"
+          ],
+          "recommendedTime": "12:35",
+          "equipmentNeeded": []
+        }
+      ]
+    }
+  ]
+}
